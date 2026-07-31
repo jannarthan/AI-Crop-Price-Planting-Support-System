@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --leaf:   #1a5c2a;
+  --sprout: #2d8a3e;
+  --lime:   #7bc142;
+  --sun:    #f5c842;
+  --gold:   #d4a017;
+  --cream:  #fdf8f0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #0d1f0f;
+  color: #e8f0e8;
+  min-height: 100vh;
+}
+
+/* ── scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(123,193,66,0.3); border-radius: 3px; }
+
+/* ── recharts tooltip ── */
+.recharts-default-tooltip {
+  background: rgba(10,26,12,0.95) !important;
+  border: 1px solid rgba(123,193,66,0.3) !important;
+  border-radius: 8px !important;
+  color: #e8f0e8 !important;
+}

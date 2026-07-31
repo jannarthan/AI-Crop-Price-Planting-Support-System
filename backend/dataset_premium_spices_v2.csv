@@ -1,0 +1,32 @@
+CropName,Bay Leaf,Black Pepper,Cardamom,Cinnamon,Cloves,Coriander,Cumin,Fennel,Fenugreek,Ginger,Nutmeg,Saffron,Star Anise,Turmeric,Vanilla
+IsSpice,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true
+Emoji,,,,,,,,,,,,,,,
+Season,All,Kharif,Kharif,All,All,Rabi,Rabi,Rabi,Rabi,Kharif,Kharif,Rabi,All,Kharif,Kharif
+Water,High,High,Very High,Medium,High,Medium,Low,Medium,Low,High,High,Low,Medium,Medium,High
+Profit,High,Very High,Exceptional,High,Very High,Medium,Medium,Medium-High,Medium-High,Very High,Very High,Exceptional,High,High,Exceptional
+Duration,Perennial,3–4 yrs (perennial),3 yrs to first harvest,2–3 yrs (perennial),5–6 yrs (perennial),90–110 days,100–120 days,130–150 days,4–5 months,8–9 months,7–9 yrs (perennial),4 months (Oct–Feb),6 yrs (perennial),8–9 months,3 yrs to first harvest
+Unit,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/gram,₹/kg,₹/kg,₹/kg
+DetailsSoil,Forest Loam,Laterite/Red,Loamy/Forest,Sandy Loam,Red/Laterite,Loamy/Black,Well-drained Loamy,Loamy/Black,Loamy/Clay,Loamy/Red,Laterite,Sandy Loam,Well-drained Loamy,Loamy/Red,Loamy
+DetailsRegion,"NE India, Kerala","Kerala, Karnataka","Kerala, Karnataka, Tamil Nadu","Kerala, Tamil Nadu","Kerala, Tamil Nadu","Rajasthan, Madhya Pradesh","Gujarat, Rajasthan","Gujarat, Rajasthan","Rajasthan, Gujarat, M.P.","Kerala, Karnataka, NE India","Kerala, Tamil Nadu",Jammu & Kashmir (Pampore only),"Arunachal Pradesh, Manipur","Andhra Pradesh, Tamil Nadu, Maharashtra","Kerala, Karnataka"
+DetailsNote,Leaves harvested from Tejpatta tree. Essential in cuisines.,"King of Spices. Needs well-drained laterite soil & shade trees. India exports 35,000 MT/yr.","Queen of Spices. Shade-loving, high-altitude plant. Fetch up to ₹1,500/kg.",Bark of Cinnamomum tree. Ceylon variety commands premium over Cassia.,Evergreen tree. Buds harvested before opening. Eugenol used in pharma.,Grown for seeds and leaves. Sensitive to frost.,Highly traded spice. Requires dry and cool climate.,Cultivated as a winter crop. High essential oil demand.,Both seeds & leaves used. Rajasthan produces 80% of India supply.,Fresh + dry form. Oleoresin extraction adds 3× value. Strong export demand.,Tree yields both nutmeg and mace. Thrives in humid climates.,World's costliest spice. Only 1–2g per flower. ₹2.5–4.5 lakh/kg. GI-tagged.,"Rare in India. Shikimic acid source (flu drug precursor). ₹800–1,200/kg.",India produces 80% of world supply. Curcumin content determines export price.,"Second costliest spice. Requires hand-pollination. ₹40,000–70,000/kg dried."
+RuleSoils,Forest Loam|Loamy,Laterite|Red,Loamy|Forest Loam,Sandy|Loamy,Red|Laterite,Loamy|Black,Loamy|Sandy Loam,Loamy|Black|Clay,Loamy|Clay,Loamy|Red,Laterite|Red,Sandy|Sandy Loam,Loamy,Loamy|Red|Clay,Loamy
+RuleSeasons,Kharif|Rabi|Zaid,Kharif,Kharif,Kharif|Rabi|Zaid,Kharif|Rabi|Zaid,Rabi,Rabi,Rabi,Rabi,Kharif,Kharif|Rabi|Zaid,Rabi,Kharif|Rabi|Zaid,Kharif,Kharif
+RuleRainMin,1000,1200,1500,1000,1200,200,150,200,200,700,1500,100,800,700,1200
+RuleRainMax,2000,2500,3500,2500,2500,400,300,500,500,2000,2500,300,1500,1500,2000
+RuleTempMin,15,20,18,20,20,15,10,15,10,20,22,5,15,20,22
+RuleTempMax,30,35,28,30,32,28,25,25,25,30,32,20,25,30,32
+Hist_Oct,80,580,1050,380,950,80,280,110,55,50,550,2400,900,200,45000
+Hist_Nov,85,610,1080,400,980,85,290,115,58,55,570,2500,920,210,47000
+Hist_Dec,85,630,1100,420,1000,90,310,120,62,65,590,2700,950,195,48500
+Hist_Jan,90,660,1130,410,1020,92,320,125,65,70,600,2900,980,185,50000
+Hist_Feb,95,690,1180,430,1030,95,330,130,68,60,610,3050,1000,190,52000
+Hist_Mar,100,720,1240,450,1050,98,340,135,70,55,620,3200,1020,185,54000
+Fore_Apr,105,650,1290,470,1080,100,350,140,72,52,630,3300,1050,180,56000
+Fore_May,110,400,1350,490,1100,105,340,145,75,58,640,3400,1080,175,58000
+Fore_Jun,115,800,1400,510,1120,100,360,150,78,70,660,3500,1100,180,60000
+Fore_Jul,120,820,1380,500,1100,110,370,155,76,75,670,3600,1090,190,62000
+MarketRegion,Sikkim,Kerala,Kerala/Ktka,Kerala,Kerala,Rajasthan,Gujarat,Gujarat,,Kerala,Kerala,J&K,Arunachal,Andhra P.,Kerala/Ktka
+MarketMSP,,,,,,,,,,,,,,,
+MarketPrice,100,720,1240,450,1050,98,340,135,,55,620,3200,1020,185,54000
+MarketTrend,+2.0%,+8.2%,+5.4%,+4.6%,+3.0%,+1.2%,+2.5%,+4.1%,,-5.0%,+3.1%,+12.3%,+2.2%,-2.1%,+3.8%
+MarketMood,up,up,up,up,up,up,up,up,,down,up,up,up,down,up

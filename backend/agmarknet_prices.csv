@@ -1,0 +1,19 @@
+State_Name,District_Name,Market_Name,Commodity,Variety,Grade,Min_Price,Max_Price,Modal_Price,Price_Date
+Kerala,Idukki,Kumily,Cardamom,Small,FAQ,1250,1400,1350,2026-03-01
+Kerala,Idukki,Kumily,Black Pepper,Garbled,FAQ,680,720,700,2026-03-01
+Kerala,Wayanad,Kalpetta,Black Pepper,Un-garbled,FAQ,650,690,670,2026-03-01
+Jammu and Kashmir,Pulwama,Pampore,Saffron,Mogra,Premium,280000,320000,300000,2026-03-01
+Tamil Nadu,Erode,Erode,Turmeric,Bulb,FAQ,16000,18500,18000,2026-03-01
+Tamil Nadu,Salem,Salem,Turmeric,Finger,FAQ,17000,19000,18500,2026-03-01
+Kerala,Ernakulam,Kochi,Vanilla,Beans,FAQ,45000,55000,50000,2026-03-01
+Kerala,Ernakulam,Kochi,Cloves,FAQ,FAQ,950,1100,1050,2026-03-01
+Gujarat,Unjha,Unjha,Cumin,FAQ,FAQ,30000,35000,34000,2026-03-01
+Rajasthan,Kota,Kota,Coriander,FAQ,FAQ,8500,10000,9800,2026-03-01
+Rajasthan,Jodhpur,Jodhpur,Fennel,FAQ,FAQ,12000,14000,13500,2026-03-01
+Kerala,Thrissur,Thrissur,Nutmeg,With Shell,FAQ,500,650,620,2026-03-01
+Sikkim,Gangtok,Gangtok,Bay Leaf,FAQ,FAQ,8000,11000,10000,2026-03-01
+Arunachal Pradesh,Itanagar,Itanagar,Star Anise,FAQ,FAQ,900,1100,1020,2026-03-01
+Madhya Pradesh,Neemuch,Neemuch,Fenugreek,FAQ,FAQ,6000,7500,6800,2026-03-01
+Uttar Pradesh,Agra,Agra,rice,FAQ,FAQ,2500,3200,2800,2026-03-01
+Punjab,Ludhiana,Ludhiana,maize,FAQ,FAQ,2100,2500,2300,2026-03-01
+Maharashtra,Pune,Pune,chickpea,FAQ,FAQ,6500,7200,6800,2026-03-01

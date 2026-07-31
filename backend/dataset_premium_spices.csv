@@ -1,0 +1,32 @@
+CropName,Black Pepper,Cardamom,Cinnamon,Cloves,Fenugreek,Ginger,Saffron,Star Anise,Turmeric,Vanilla
+IsSpice,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+Emoji,,,,,,,,,,
+Season,Kharif,Kharif,All,All,Rabi,Kharif,Rabi,All,Kharif,Kharif
+Water,High,Very High,Medium,High,Low,High,Low,Medium,Medium,High
+Profit,Very High,Exceptional,High,Very High,Medium-High,Very High,Exceptional,High,High,Exceptional
+Duration,3–4 yrs (perennial),3 yrs to first harvest,2–3 yrs (perennial),5–6 yrs (perennial),4–5 months,8–9 months,4 months (Oct–Feb),6 yrs (perennial),8–9 months,3 yrs to first harvest
+Unit,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/kg,₹/gram,₹/kg,₹/kg,₹/kg
+DetailsSoil,Laterite/Red,Loamy/Forest,Sandy Loam,Red/Laterite,Loamy/Clay,Loamy/Red,Sandy Loam,Well-drained Loamy,Loamy/Red,Loamy
+DetailsRegion,"Kerala, Karnataka","Kerala, Karnataka, Tamil Nadu","Kerala, Tamil Nadu","Kerala, Tamil Nadu","Rajasthan, Gujarat, M.P.","Kerala, Karnataka, NE India",Jammu & Kashmir (Pampore only),"Arunachal Pradesh, Manipur","Andhra Pradesh, Tamil Nadu, Maharashtra","Kerala, Karnataka"
+DetailsNote,"King of Spices. Needs well-drained laterite soil & shade trees. India exports 35,000 MT/yr.","Queen of Spices. Shade-loving, high-altitude plant. Fetch up to ₹1,500/kg.",Bark of Cinnamomum tree. Ceylon variety commands premium over Cassia.,Evergreen tree. Buds harvested before opening. Eugenol used in pharma.,Both seeds & leaves used. Rajasthan produces 80% of India supply.,Fresh + dry form. Oleoresin extraction adds 3× value. Strong export demand.,World's costliest spice. Only 1–2g per flower. ₹2.5–4.5 lakh/kg. GI-tagged.,"Rare in India. Shikimic acid source (flu drug precursor). ₹800–1,200/kg.",India produces 80% of world supply. Curcumin content determines export price.,"Second costliest spice. Requires hand-pollination. ₹40,000–70,000/kg dried."
+RuleSoils,Laterite|Red,Loamy|Forest Loam,Sandy|Loamy,Red|Laterite,Loamy|Clay,Loamy|Red,Sandy|Sandy Loam,Loamy,Loamy|Red|Clay,Loamy
+RuleSeasons,Kharif,Kharif,Kharif|Rabi|Zaid,Kharif|Rabi|Zaid,Rabi,Kharif,Rabi,Kharif|Rabi|Zaid,Kharif,Kharif
+RuleRainMin,1200,1500,1000,1200,200,700,100,800,700,1200
+RuleRainMax,2500,3500,2500,2500,500,2000,300,1500,1500,2000
+RuleTempMin,20,18,20,20,10,20,5,15,20,22
+RuleTempMax,35,28,30,32,25,30,20,25,30,32
+Hist_Oct,580,1050,380,950,55,50,2400,900,200,45000
+Hist_Nov,610,1080,400,980,58,55,2500,920,210,47000
+Hist_Dec,630,1100,420,1000,62,65,2700,950,195,48500
+Hist_Jan,660,1130,410,1020,65,70,2900,980,185,50000
+Hist_Feb,690,1180,430,1030,68,60,3050,1000,190,52000
+Hist_Mar,720,1240,450,1050,70,55,3200,1020,185,54000
+Fore_Apr,750,1290,470,1080,72,52,3300,1050,180,56000
+Fore_May,780,1350,490,1100,75,58,3400,1080,175,58000
+Fore_Jun,800,1400,510,1120,78,70,3500,1100,180,60000
+Fore_Jul,820,1380,500,1100,76,75,3600,1090,190,62000
+MarketRegion,Kerala,Kerala/Ktka,Kerala,Kerala,,Kerala,J&K,Arunachal,Andhra P.,Kerala/Ktka
+MarketMSP,,,,,,,,,,
+MarketPrice,720,1240,450,1050,,55,3200,1020,185,54000
+MarketTrend,8.20%,5.40%,4.60%,3.00%,,-5.00%,12.30%,2.20%,-2.10%,3.80%
+MarketMood,up,up,up,up,,down,up,up,down,up
